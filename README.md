@@ -2,6 +2,13 @@
 
 A minimal Python command-line project showing how to keep local configuration outside source code. It uses only Python's standard library and prints whether an API key is configured without displaying its value.
 
+## Get the project
+
+```bash
+git clone https://github.com/vladimip18/store-dashboard.git
+cd store-dashboard
+```
+
 ## Setup
 
 Create and activate a virtual environment:
