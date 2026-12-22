@@ -53,3 +53,19 @@ If a required value is missing, the program prints which setting needs to be add
 ## Dependencies
 
 The program uses only modules included with Python: `os`, `sys`, and `pathlib`. No internet connection or third-party package installation is needed.
+
+## SQL exercises
+
+The file `exercises.sql` contains the eight read-only queries for the course exercises. Run each query separately in DBeaver, or run the complete file with `psql`:
+
+```bash
+psql -U postgres -d postgres -f exercises.sql
+```
+
+If PostgreSQL is in the course container named `pg`, start it first with `docker start pg`. In Windows PowerShell, you can pass the file into the container like this:
+
+```powershell
+Get-Content -Raw .\exercises.sql | docker exec -i pg psql -U postgres -d postgres
+```
+
+The ninth exercise is answered in comments at the end of `exercises.sql` because it asks for an explanation rather than SQL.
